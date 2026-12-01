@@ -12,8 +12,8 @@ void func_800662B0(s16 idx){
     f32 dist;
     s16 id;
 
-    actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
-    dist = func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0);
+    actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
+    dist = func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0);
     actor = GET_ACTOR_PTR(idx);
 
     (void)" KAIZOKU NEZUMI SLEEP\n";

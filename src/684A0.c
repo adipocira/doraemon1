@@ -54,14 +54,14 @@ void func_800678A0(s16 idx){
     static s16 D_801590D0;
 
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     s16 i;
-    s16 temp1 = D_80159178->unk48[cdata.unk41].unk0; 
+    s16 temp1 = D_80159178[cdata.unk41].unk48[0].unk0; 
     Actor* actor3;
     f32 dist;
     s16 id;
 
-    dist = func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0);\
+    dist = func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0);\
     if(dist < 300.0f){\
         if(D_80159174 > 100.0f && actor->actorVars.varA0.integer == 0){
             actor->actorVars.varA0.integer = 1;

@@ -34,7 +34,7 @@ void func_80071A10(s16 idx){
         5,  -28, 46,  -585, 2,    19,  20, 21,   22,  23, 24,  -1, 3,    82, 164, -771, -28, 0,   -448, 2,
         25, 26,  27,  28,   29,   30,  31, 32,   33,  34, 35,  36, 37,   38, 39,  40,   41,  42,  43,   -1,
     };
-    Actor* actor1 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor1 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     Actor* actor = GET_ACTOR_PTR(idx);
     s16 i;
     s16 id;

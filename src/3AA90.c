@@ -91,8 +91,8 @@ void func_80039E90(s16 idx){
 void func_80039FDC(s16 idx, f32 arg1){
     s32 pad;
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
-    f32 dist = func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
+    f32 dist = func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0);
     f32 degAng = func_80025C48(actor2->pos.z - actor->pos.z, actor2->pos.x - actor->pos.x);
     f32 ang = DEG2RAD_ALT(degAng);
     f32 var_fv1;
@@ -144,7 +144,7 @@ void func_8003A274(s16 idx){
             GET_ACTOR_PTR(idx)->status = 1;
             break;
         case 1:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 350.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 350.0f){
                 if(cdata.item & CDATA_ITEM(ZZ_ITEM_ANYWHERE_DOOR)){
                     actor->actorVars.varA4.integer = 1;
                     func_80022F20(idx, func_80039E90);
@@ -163,7 +163,7 @@ void func_8003A274(s16 idx){
             }
             break;
         case 12:
-            if(!(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 370.0f)){
+            if(!(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 370.0f)){
                 GET_ACTOR_PTR(idx)->status = 1;
             }
             break;
@@ -187,13 +187,13 @@ void func_8003A400(s16 idx){
             D_8015904C = 0;
             break;
         case 1:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 450.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 450.0f){
                 actor->actorVars.varA4.integer = 2;
                 func_80022F20(idx, func_80039E90);
             }
             return;
         case 10:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 430.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 430.0f){
                 D_80159046 = func_8007E8E0(2);
 
                 if(D_80159046 == 4){
@@ -250,7 +250,7 @@ void func_8003A400(s16 idx){
             }
             break;
         case 12:
-            if(!(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 450.0f)){
+            if(!(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 450.0f)){
                 GET_ACTOR_PTR(idx)->status = 10;
             }
             break;
@@ -308,13 +308,13 @@ void func_8003A8A0(s16 idx){
             }
             break;
         case 1:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 150.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 150.0f){
                 actor->actorVars.varA4.integer = 3;
                 func_80022F20(idx, func_80039E90);
             }
             return;
         case 10:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 130.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 130.0f){
                 D_8015904E = func_8007E8E0(3);
 
                 if(D_8015904E == 4){
@@ -356,7 +356,7 @@ void func_8003A8A0(s16 idx){
             }
             break;
         case 12:
-            if(!(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 150.0f)){
+            if(!(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 150.0f)){
                 GET_ACTOR_PTR(idx)->status = 10;
             }
             break;
@@ -435,13 +435,13 @@ void func_8003ADF8(s16 idx){
             D_8015905E = 0;
             break;
         case 1:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 370.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 370.0f){
                 GET_ACTOR_PTR(idx)->actorVars.varA4.integer = 4;
                 func_80022F20(idx, func_80039E90);
             }
             return;
         case 10:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 350.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 350.0f){
                 D_80159058 = func_8007E8E0(4);
 
                 if(D_80159058 == 4){
@@ -481,7 +481,7 @@ void func_8003ADF8(s16 idx){
             }
             break;
         case 12:
-            if(!(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 370.0f)){
+            if(!(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 370.0f)){
                 GET_ACTOR_PTR(idx)->status = 10;
             }
             break;
@@ -528,7 +528,7 @@ void func_8003B180(s16 idx){
             GET_ACTOR_PTR(idx)->status = 1;
             break;
         case 1:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 410.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 410.0f){
                 actor->actorVars.varA4.integer = 5;
                 func_80022F20(idx, func_80039E90);
             }
@@ -551,14 +551,14 @@ void func_8003B23C(s16 idx){
             GET_ACTOR_PTR(idx)->status = 10;
             break;
         case 1:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 330.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 330.0f){
                 GET_ACTOR_PTR(idx)->actorVars.varA4.integer = 6;
                 func_80022F20(idx, func_80039E90);
                 cdata.item |= 0x100000;
             }
             return;
         case 10:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 310.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 310.0f){
                 D_80159064 = func_8007E8E0(6);
 
                 if(D_80159064 == 4){
@@ -598,7 +598,7 @@ void func_8003B23C(s16 idx){
             }
             break;
         case 12:
-            if(!(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 330.0f)){
+            if(!(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 330.0f)){
                 GET_ACTOR_PTR(idx)->status = 10;
             }
             break;
@@ -733,13 +733,13 @@ void func_8003B8AC(s16 idx){
             GET_ACTOR_PTR(idx)->status = 10;
             break;
         case 1:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 320.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 320.0f){
                 GET_ACTOR_PTR(idx)->actorVars.varA4.integer = 8;
                 func_80022F20(idx, func_80039E90);
             }
             return;
         case 10:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 300.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 300.0f){
                 D_80159074 = func_8007E8E0(8);
 
                 if(D_80159074 == 4){
@@ -777,7 +777,7 @@ void func_8003B8AC(s16 idx){
             }
             break;
         case 12:
-            if(!(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 320.0f)){
+            if(!(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 320.0f)){
                 GET_ACTOR_PTR(idx)->status = 10;
             }
             break;
@@ -837,7 +837,7 @@ void func_8003BC34(s16 idx){
         case 1:
             return;
         case 10:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 1150.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 1150.0f){
                 D_8015907C = func_8007E8E0(9);
 
                 if(D_8015907C == 4){
@@ -877,7 +877,7 @@ void func_8003BC34(s16 idx){
             }
             break;
         case 12:
-            if(!(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 1170.0f)){
+            if(!(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 1170.0f)){
                 GET_ACTOR_PTR(idx)->status = 10;
             }
             break;
@@ -937,13 +937,13 @@ void func_8003BFAC(s16 idx){
             }
             break;
         case 1:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 150.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 150.0f){
                 GET_ACTOR_PTR(idx)->actorVars.varA4.integer = 14;
                 func_80022F20(idx, func_80039E90);
             }
             return;
         case 10:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 130.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 130.0f){
                 D_80159084 = func_8007E8E0(10);
 
                 if(D_80159084 == 4){
@@ -990,7 +990,7 @@ void func_8003BFAC(s16 idx){
             }
             break;
         case 12:
-            if(!(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 150.0f)){
+            if(!(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 150.0f)){
                 GET_ACTOR_PTR(idx)->status = 10;
             }
             break;
@@ -1047,7 +1047,7 @@ void func_8003C478(s16 idx){
 
 
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
 
     switch(GET_ACTOR_PTR(idx)->status){
         case 0:
@@ -1070,14 +1070,14 @@ void func_8003C53C(s16 idx){
     static u16 D_8015909C;
 
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
 
     switch(GET_ACTOR_PTR(idx)->status){
         case 0:
             GET_ACTOR_PTR(idx)->status = 10;
             break;
         case 1:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 160.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 160.0f){
                 GET_ACTOR_PTR(idx)->actorVars.varA4.integer = 10;
                 func_80022F20(idx, func_80039E90);
                 actor2->flags |= 0x4000;
@@ -1085,7 +1085,7 @@ void func_8003C53C(s16 idx){
             
             break;
         case 10:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 140.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 140.0f){
                 D_80159096 = func_8007E8E0(12);
 
                 if(D_80159096 == 4){
@@ -1120,7 +1120,7 @@ void func_8003C53C(s16 idx){
             }
             break;
         case 12:
-            if(!(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 160.0f)){
+            if(!(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 160.0f)){
                 GET_ACTOR_PTR(idx)->status = 10;
             }
             break;
@@ -1160,14 +1160,14 @@ void func_8003C88C(s16 idx){
     static u16 D_801590A4;
 
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     
     switch(GET_ACTOR_PTR(idx)->status){
         case 0:
             GET_ACTOR_PTR(idx)->status = 10;
             break;
         case 1:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 300.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 300.0f){
                 GET_ACTOR_PTR(idx)->actorVars.varA4.integer = 11;
                 func_80022F20(idx, func_80039E90);
                 actor2->flags |= 0x4000;
@@ -1175,7 +1175,7 @@ void func_8003C88C(s16 idx){
             
             break;
         case 10:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 280.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 280.0f){
                 D_8015909E = func_8007E8E0(13);
 
                 if(D_8015909E == 4){
@@ -1210,7 +1210,7 @@ void func_8003C88C(s16 idx){
             }
             break;
         case 12:
-            if(!(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 300.0f)){
+            if(!(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 300.0f)){
                 GET_ACTOR_PTR(idx)->status = 10;
             }
             break;
@@ -1249,14 +1249,14 @@ void func_8003CBDC(s16 idx){
     static u16 D_801590AC;
 
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     
     switch(GET_ACTOR_PTR(idx)->status){
         case 0:
             GET_ACTOR_PTR(idx)->status = 10;
             break;
         case 1:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 430.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 430.0f){
                 GET_ACTOR_PTR(idx)->actorVars.varA4.integer = 12;
                 func_80022F20(idx, func_80039E90);
                 actor2->flags |= 0x4000;
@@ -1264,7 +1264,7 @@ void func_8003CBDC(s16 idx){
             
             break;
         case 10:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 410.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 410.0f){
                 D_801590A6 = func_8007E8E0(14);
 
                 if(D_801590A6 == 4){
@@ -1298,7 +1298,7 @@ void func_8003CBDC(s16 idx){
             }
             break;
         case 12:
-            if(!(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 430.0f)){
+            if(!(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 430.0f)){
                 GET_ACTOR_PTR(idx)->status = 10;
             }
             break;
@@ -1335,7 +1335,7 @@ void func_8003CF2C(s16 idx){
     static u16 D_801590B0;
 
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     
     switch(GET_ACTOR_PTR(idx)->status){
         case 0:
@@ -1347,7 +1347,7 @@ void func_8003CF2C(s16 idx){
             }
             break;
         case 1:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 180.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 180.0f){
                 actor->actorVars.varA4.integer = 13;
                 D_800F3952 = 1;
                 func_80022F20(idx, func_80039E90);
@@ -1355,7 +1355,7 @@ void func_8003CF2C(s16 idx){
             }
             break;
         case 10:
-            if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < 230.0f){
+            if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 230.0f){
                 func_8007E8E0(15);
                 D_801590AE = 0;
                 GET_ACTOR_PTR(idx)->status = 11;

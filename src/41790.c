@@ -156,9 +156,9 @@ void func_80040BD8(s16 idx){
 
 void func_80041268(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor1 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor1 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     
-    f32 temp = func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0);
+    f32 temp = func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0);
     
     s16 id;
 
@@ -468,7 +468,7 @@ void func_80042040(s16 idx){
 
 void func_800420A4(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor1 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor1 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     
     switch(actor->status){
         case 0:
@@ -553,8 +553,8 @@ void func_800420A4(s16 idx){
 
 void func_80042418(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor1 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
-    f32 temp = func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor1 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
+    f32 temp = func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0);
 
     switch(actor->status){
         case 0:

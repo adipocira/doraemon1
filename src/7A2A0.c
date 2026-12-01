@@ -37,7 +37,7 @@ extern Vec3f D_802BECBC[];
 
 void func_800796A0(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     Actor* actor3;
     Actor* actor4;
     D_802BED74_struct* v1;
@@ -94,7 +94,7 @@ void func_800796A0(s16 idx){
 
                 actor3 = GET_ACTOR_PTR(D_800F0588.unkA2);
                 actor3->actorVars.varA0.integer = id;
-                actor3->actorVars.varA4.integer = D_80159178->unk48[cdata.unk41].unk0;
+                actor3->actorVars.varA4.integer = D_80159178[cdata.unk41].unk48[0].unk0;
 
                 actor3->actorVars.varB4.fp = sinf(DEG2RAD_ALT(func_8000ADE0(actor->rot.y - 135.0f))) * 220.0f;
                 actor3->actorVars.varB8.fp = 25.0f;

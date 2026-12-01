@@ -29,7 +29,7 @@ extern f32 D_80154604;
 
 void func_80054670(s16 idx){
     s32 pad;
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0); 
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0); 
     Actor* actor = GET_ACTOR_PTR(idx);
     s16 i;
     f32 temp3;
@@ -37,7 +37,7 @@ void func_80054670(s16 idx){
     Actor* actor3;
     f32 temp5;
     s16 id;
-    s16 temp1 = D_80159178->unk48[cdata.unk41].unk0;
+    s16 temp1 = D_80159178[cdata.unk41].unk48[0].unk0;
     f32 temp = func_80024E0C(idx, temp1);
 
     (void)"shadow = %d\n";
@@ -695,7 +695,7 @@ void func_80054670(s16 idx){
                     func_80023644(1, 0x2E, actor->pos.x, actor->pos.y + 70.0f, actor->pos.z, 0.0f, 0.0f, 0.0f);
                 }
 
-                GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->flags &= ~0x4000;
+                GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->flags &= ~0x4000;
                 D_800E69C0.syscalls |= 1;
                 return;
             }

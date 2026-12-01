@@ -13,7 +13,7 @@ extern u16 D_800F3952;
 
 void func_80065230(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     static s32 D_801590C0;
     static s32 D_801590C4;
     static s32 D_801590C8;

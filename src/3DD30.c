@@ -14,7 +14,7 @@
 
 void func_8003D130(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor1 =  GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);  
+    Actor* actor1 =  GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);  
     s32 temp;
     s32 temp2;
     f32 temp1;
@@ -40,7 +40,7 @@ void func_8003D130(s16 idx){
                 actor->status = 1;
                 break;
             case 1:
-                if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) < actor->actorVars.varA0.fp * 4.0f){
+                if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) < actor->actorVars.varA0.fp * 4.0f){
                     actor->status = 2;
                     actor->actorVars.varB0.integer = random(0) % 20U;
                 }
@@ -57,7 +57,7 @@ void func_8003D130(s16 idx){
                     actor->pos.z = (actor->actorVars.varAC.fp + (temp2 % (u32)(s32)(actor->actorVars.varA0.fp * 2))) - actor->actorVars.varA0.fp;
                     actor->pos.y = actor->actorVars.varA8.fp;
 
-                    actor->actorVars.varB8.fp = func_800253B0(idx,  D_80159178->unk48[cdata.unk41].unk0);
+                    actor->actorVars.varB8.fp = func_800253B0(idx,  D_80159178[cdata.unk41].unk48[0].unk0);
                     actor->actorVars.varC8.integer = 0;
                     actor->rot.x = 0.0f;
                 }
@@ -308,7 +308,7 @@ void func_8003DC20(s16 idx){
             actor->actorVars.varB4.fp += 0.5;
             actor->actorVars.varBC.fp += actor->actorVars.varB4.fp;
 
-            if(func_80025288(idx, D_80159178->unk48[cdata.unk41].unk0) < 0){
+            if(func_80025288(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 0){
                 actor->rot.y += 4.0f;
 
                  while (actor->rot.y >= 360.0f) {
@@ -324,7 +324,7 @@ void func_8003DC20(s16 idx){
                 
             }
 
-            if(actor->pos.y - actor->actorVars.varBC.fp < GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->pos.y){
+            if(actor->pos.y - actor->actorVars.varBC.fp < GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->pos.y){
                 actor->status = 7;
                 zzAudioSoundPlaySoundActor(0x44, 2, idx);
                 actor->actorVars.varB8.fp = actor->actorVars.varB4.fp;
@@ -410,7 +410,7 @@ void func_8003E410(s16 idx){
             break;
         case 3:
             actor->actorVars.varA0.integer = 4;
-            actor->actorVars.varA8.integer = func_80025288(idx, D_80159178->unk48[cdata.unk41].unk0);
+            actor->actorVars.varA8.integer = func_80025288(idx, D_80159178[cdata.unk41].unk48[0].unk0);
             actor->actorVars.varB0.integer = 9;
             actor->actorVars.varB4.integer = 2;
             break;
@@ -418,39 +418,39 @@ void func_8003E410(s16 idx){
             actor->rot.y -= (actor->actorVars.varA8.integer * actor->actorVars.varB0.integer);
 
             if(actor->actorVars.varA8.integer > 0){
-                if(func_80025288(idx, D_80159178->unk48[cdata.unk41].unk0) < 0){
+                if(func_80025288(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 0){
                     actor->actorVars.varB0.integer--;
 
                     if(actor->actorVars.varB0.integer == 0){
                         actor->actorVars.varB4.integer--;
 
                         if(actor->actorVars.varB4.integer != 0){
-                            actor->actorVars.varA8.integer = func_80025288(idx, D_80159178->unk48[cdata.unk41].unk0);
+                            actor->actorVars.varA8.integer = func_80025288(idx, D_80159178[cdata.unk41].unk48[0].unk0);
                             actor->actorVars.varB0.integer = 9;
                         }
                         else{
                             actor->actorVars.varA0.integer = 5;
-                            actor->actorVars.varAC.integer = func_800253B0(idx, D_80159178->unk48[cdata.unk41].unk0);                            
-                            actor->actorVars.varA8.integer = func_80025288(idx, D_80159178->unk48[cdata.unk41].unk0);     
+                            actor->actorVars.varAC.integer = func_800253B0(idx, D_80159178[cdata.unk41].unk48[0].unk0);                            
+                            actor->actorVars.varA8.integer = func_80025288(idx, D_80159178[cdata.unk41].unk48[0].unk0);     
                         }
                     }
                 }
             }
             else{
-                if(func_80025288(idx, D_80159178->unk48[cdata.unk41].unk0) > 0){
+                if(func_80025288(idx, D_80159178[cdata.unk41].unk48[0].unk0) > 0){
                     actor->actorVars.varB0.integer--;
 
                     if(actor->actorVars.varB0.integer == 0){
                         actor->actorVars.varB4.integer--;
 
                         if(actor->actorVars.varB4.integer != 0){
-                            actor->actorVars.varA8.integer = func_80025288(idx, D_80159178->unk48[cdata.unk41].unk0);
+                            actor->actorVars.varA8.integer = func_80025288(idx, D_80159178[cdata.unk41].unk48[0].unk0);
                             actor->actorVars.varB0.integer = 9;
                         }
                         else{
                             actor->actorVars.varA0.integer = 5;
-                            actor->actorVars.varAC.integer = func_800253B0(idx, D_80159178->unk48[cdata.unk41].unk0);                            
-                            actor->actorVars.varA8.integer = func_80025288(idx, D_80159178->unk48[cdata.unk41].unk0);     
+                            actor->actorVars.varAC.integer = func_800253B0(idx, D_80159178[cdata.unk41].unk48[0].unk0);                            
+                            actor->actorVars.varA8.integer = func_80025288(idx, D_80159178[cdata.unk41].unk48[0].unk0);     
                         }
                     }
                 }
@@ -460,7 +460,7 @@ void func_8003E410(s16 idx){
             if(actor->actorVars.varA8.integer > 0){
                 actor->rot.y -= 10.0f;
 
-                if(func_80025288(idx, D_80159178->unk48[cdata.unk41].unk0) < 0){
+                if(func_80025288(idx, D_80159178[cdata.unk41].unk48[0].unk0) < 0){
                     actor->rot.y = actor->actorVars.varAC.integer;
                     zzAudioSoundPlaySoundActor(0x45, 2, idx);
                     actor->actorVars.varA0.integer = 6;
@@ -471,7 +471,7 @@ void func_8003E410(s16 idx){
             else{
                 actor->rot.y += 10.0f;
 
-                if(func_80025288(idx, D_80159178->unk48[cdata.unk41].unk0) > 0){
+                if(func_80025288(idx, D_80159178[cdata.unk41].unk48[0].unk0) > 0){
                     actor->rot.y = actor->actorVars.varAC.integer;
                     zzAudioSoundPlaySoundActor(0x45, 2, idx);
                     actor->actorVars.varA0.integer = 6;
@@ -804,7 +804,7 @@ void func_8003F190(s16 idx) {
 
 void func_8003F990(s16 idx) {
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor1 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);  
+    Actor* actor1 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);  
     Actor* p2;
     f32 temp1;
     f32 y;
@@ -1119,9 +1119,9 @@ void func_80040404(s16 idx) {
 
 void func_800407FC(s16 idx) {
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor1 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor1 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     s32 id;
-    f32 temp = func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0);
+    f32 temp = func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0);
 
     switch (actor->status) {
         case 0:

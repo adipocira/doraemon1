@@ -349,7 +349,7 @@ void func_8002DB90(s16 idx){
             x = actor->pos.x + actor->dir.x * 2;
             z = actor->pos.z + actor->dir.z * 2;
             
-            y = actor->pos.y - GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->pos.y;
+            y = actor->pos.y - GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->pos.y;
             func_80016EB8(&D_800F9910, cdata.nextstg, x, actor->pos.y + y * 6.0f, z, 0.0f, -y * 7.5, 0.0f);
 
             if(D_800F9910.unk1 != 0){
@@ -408,7 +408,7 @@ void func_8002DEF0(s16 idx){
 
             x = actor->pos.x + actor->dir.x * 2;
             z = actor->pos.z + actor->dir.z * 2;
-            y = actor->pos.y - GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->pos.y;
+            y = actor->pos.y - GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->pos.y;
             func_80016EB8(&D_800F9910, cdata.nextstg, x, actor->pos.y + y * 6.0f, z, 0.0f, -y * 7.5, 0.0f);
 
             if(D_800F9910.unk1 != 0){
@@ -921,7 +921,7 @@ void func_8002F624(s16 idx){
     
     switch(GET_ACTOR_PTR(idx)->status){
         case 0:
-            GET_ACTOR_PTR(idx)->actorVars.varA0.integer = D_80159178->unk48[cdata.unk41].unk0;
+            GET_ACTOR_PTR(idx)->actorVars.varA0.integer = D_80159178[cdata.unk41].unk48[0].unk0;
             GET_ACTOR_PTR(idx)->actorVars.varA4.fp = 20.0f;
             GET_ACTOR_PTR(idx)->actorVars.varA8.fp = 0.0f;
             GET_ACTOR_PTR(idx)->actorVars.varAC.fp = 0.0f;
@@ -960,7 +960,7 @@ void func_8002F820(s16 idx){
     
     switch(GET_ACTOR_PTR(idx)->status){
         case 0:
-            GET_ACTOR_PTR(idx)->actorVars.varA0.integer = D_80159178->unk48[cdata.unk41].unk0;
+            GET_ACTOR_PTR(idx)->actorVars.varA0.integer = D_80159178[cdata.unk41].unk48[0].unk0;
             GET_ACTOR_PTR(idx)->actorVars.varA4.fp = 10.0f;
             GET_ACTOR_PTR(idx)->actorVars.varA8.fp = 0.0f;
             GET_ACTOR_PTR(idx)->actorVars.varAC.fp = 0.0f;
@@ -1743,7 +1743,7 @@ s16 func_80030F64(Actor* actor){
 
 void func_80031254(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
 
     switch(GET_ACTOR_PTR(idx)->status){
         case 0:

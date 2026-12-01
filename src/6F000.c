@@ -80,7 +80,7 @@ void func_8006E400(s16 idx) {
             actor->status = 10;
             break;
         case 10:
-            if (func_80024E0C(actor->actorVars.varA4.integer, D_80159178->unk48[cdata.unk41].unk0) < 50.0f) {
+            if (func_80024E0C(actor->actorVars.varA4.integer, D_80159178[cdata.unk41].unk48[0].unk0) < 50.0f) {
                 actor->status = 15;
             }
             break;
@@ -90,7 +90,7 @@ void func_8006E400(s16 idx) {
             }
             break;
         case 20:
-            if (func_80024E0C(actor->actorVars.varA4.integer, D_80159178->unk48[cdata.unk41].unk0) > 100.0f) {
+            if (func_80024E0C(actor->actorVars.varA4.integer, D_80159178[cdata.unk41].unk48[0].unk0) > 100.0f) {
                 actor->status = 10;
             }
             break;

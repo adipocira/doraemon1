@@ -247,7 +247,7 @@ static s32 __op_scene_1(){
         case 0:    
             D_800E69C0.unk48 = func_80023644(6, 0x15F, 1150.0f, 95.0f, 290.0f, 0.0f, 0.0f, 0.0f);
             D_800E69C0.unk4A = func_80023644(6, 0x1E2, 1150.0f, 95.0f, 290.0f, 0.0f, 0.0f, 0.0f);
-            D_80159178->unk48[cdata.unk41].unk0 = D_800E69C0.unk4A;
+            D_80159178[cdata.unk41].unk48[0].unk0 = D_800E69C0.unk4A;
             
             func_80022F20(D_800E69C0.unk48, func_8002F820);
 

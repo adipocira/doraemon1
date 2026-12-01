@@ -29,8 +29,8 @@ extern f32 D_800F054C;
 
 void func_800669B0(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
-    f32 dist = func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
+    f32 dist = func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0);
 
     switch(actor->status){
         case 0:
@@ -86,7 +86,7 @@ void func_80066BC8(s16 idx){
     s16 id;
     s16 i;
     s16 pad;
-    s16 temp1 = D_80159178->unk48[cdata.unk41].unk0;
+    s16 temp1 = D_80159178[cdata.unk41].unk48[0].unk0;
     Actor *actor2 = GET_ACTOR_PTR(temp1);
     f32 temp2;
 

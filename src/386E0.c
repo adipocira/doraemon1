@@ -251,7 +251,7 @@ void func_80038224(s16 idx){
         case 2:
             if(func_80012D40(0x13, 0, 0) == 0){
                 func_80089A4C();
-                GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->flags &= ~0x4000;
+                GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->flags &= ~0x4000;
                 func_80023FCC(idx);
             }
             break;
@@ -282,7 +282,7 @@ void func_800383E4(s16 idx){
         case 1:
             if(func_80012D40(0x13, 0, 0) == 0){
                 func_80089A4C();
-                GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->flags &= ~0x4000;
+                GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->flags &= ~0x4000;
                 
                 D_800E6B20_setXY(75, 183);\
                 D_800E6B20.unk19 = cdata.tellerSpeedDelay;\
@@ -302,7 +302,7 @@ void func_800383E4(s16 idx){
 void func_800385C0(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
     s32 temp;
-    s16 temp2 = D_80159178->unk48[cdata.unk41].unk0;
+    s16 temp2 = D_80159178[cdata.unk41].unk48[0].unk0;
     u16 temp3;
     s16 temp1;
     s16 pad1;
@@ -384,7 +384,7 @@ void func_800385C0(s16 idx){
                 
             if(func_80012D40(0x13, temp, 0) == 0){
                 func_80089A4C();
-                GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->flags &= ~0x4000;
+                GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->flags &= ~0x4000;
                 func_80023FCC(D_800F0588.unkA2);
                 
                 D_800E6B20_setXY(75, 183);
@@ -439,13 +439,13 @@ void func_80038A0C(s16 idx){
     temp2 = D_80141CB0[idx].unk0;
     
     if(temp2 != -1){
-        GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->actorVars.varE0.fp += 0.5;
+        GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->actorVars.varE0.fp += 0.5;
             
-        if(GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->actorVars.varE0.fp > 24.0f){
-            GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->actorVars.varE0.fp = 24.0f;
+        if(GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->actorVars.varE0.fp > 24.0f){
+            GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->actorVars.varE0.fp = 24.0f;
         }
 
-        (s16)GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->actorVars.varD4.integer = 0xC;
+        (s16)GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->actorVars.varD4.integer = 0xC;
 
         if(1);
 
@@ -626,7 +626,7 @@ f32 func_800391A4(s16 idx1, s16 idx2, Vec3f* pos){
 
 void func_80039254(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor1 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor1 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     f32 dist;
     f32 r = DEG2RAD_ALT(actor->rot.y);
     f32 r2;
@@ -642,7 +642,7 @@ void func_80039254(s16 idx){
     pos.y = 0.0f;
     pos.z = cosf(r) * 8.0f;
 
-    dist = func_800391A4(idx, D_80159178->unk48[cdata.unk41].unk0, &pos);
+    dist = func_800391A4(idx, D_80159178[cdata.unk41].unk48[0].unk0, &pos);
 
     r = func_80025C48((actor1->pos.z - actor->pos.z) + pos.z, (actor1->pos.x - actor->pos.x) + pos.x);
     r2 = DEG2RAD_ALT(r);

@@ -18,7 +18,7 @@ extern u16 D_8015A392;
 
 void func_800655D0(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     s32 id;
     s16 id2;
     
@@ -101,7 +101,7 @@ void func_800655D0(s16 idx){
         case 3:
             break;
     }
-    if(actor->actorVars.varC0.integer == 0x32 && ((func_80024E0C(actor->actorVars.varD8.integer, D_80159178->unk48[cdata.unk41].unk0) > 1000.0f) || actor2->pos.y < 400.0f)){
+    if(actor->actorVars.varC0.integer == 0x32 && ((func_80024E0C(actor->actorVars.varD8.integer, D_80159178[cdata.unk41].unk48[0].unk0) > 1000.0f) || actor2->pos.y < 400.0f)){
         GET_ACTOR_PTR(actor->actorVars.varBC.integer)->actorVars.varA0.integer = 1;
         actor->actorVars.varC0.integer = 0;
 
@@ -155,7 +155,7 @@ void func_800655D0(s16 idx){
 
 void func_80065C70(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);   
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);   
     s16 i;
     s16 id;
 
@@ -193,7 +193,7 @@ void func_80065C70(s16 idx){
 }
 
 void func_80065E7C(s16 idx){
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);   
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);   
     Actor* actor = GET_ACTOR_PTR(idx);
     s16 i;
     s16 id;
@@ -232,7 +232,7 @@ void func_80065E7C(s16 idx){
 }
 
 void func_80066088(s16 idx){
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);   
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);   
     Actor* actor = GET_ACTOR_PTR(idx);
     s16 i;
     s16 id;    

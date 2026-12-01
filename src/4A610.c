@@ -244,11 +244,11 @@ void func_80049A10(s16 idx) {
     s16 id;
     s16 pad;
 
-    actor1 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
-    v0 = func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0);
+    actor1 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
+    v0 = func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0);
     actor = GET_ACTOR_PTR(idx);
 
-    v1 = func_80074E68(actor->rot.y, func_800253B0(idx, D_80159178->unk48[cdata.unk41].unk0));
+    v1 = func_80074E68(actor->rot.y, func_800253B0(idx, D_80159178[cdata.unk41].unk48[0].unk0));
 
     (void)" you'r time is %d clock!\n";
 
@@ -725,10 +725,10 @@ s32 D_800B55E0[] = {
 
 void func_8004AF68(s16 idx) {
     Actor* actor;
-    Actor* actor1 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor1 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     f32 v0;
 
-    v0 = func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0);
+    v0 = func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0);
     actor = GET_ACTOR_PTR(idx);
 
     if (actor->unk38 != 0xFFFF) {

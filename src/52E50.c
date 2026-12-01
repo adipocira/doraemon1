@@ -18,14 +18,14 @@ extern f32 D_80159170;
 
 void func_80052250(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0); 
+    Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0); 
     s16 i;
     s16 id;
     f32 t1;
     f32 t2;
     f32 t3;
-    s16 temp1 = D_80159178->unk48[cdata.unk41].unk0;
-    f32 temp = func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0);
+    s16 temp1 = D_80159178[cdata.unk41].unk48[0].unk0;
+    f32 temp = func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0);
     s32 temp4 = GET_ACTOR_PTR(idx)->status;
 
     (void)"hit point =%d\n";
@@ -111,7 +111,7 @@ void func_80052250(s16 idx){
             if(!func_80012D40(0xB, actor->actorVars.varD0.integer, 1)){
                 D_800E6B20_sets2(0x4B, 0xB7, cdata.tellerSpeedDelay, 1, 0xB, 4, 5);
                 D_800F0588.unk30 = 0;
-                GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->flags &= ~0x4000;
+                GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->flags &= ~0x4000;
                 D_800F9B08[0x20].unk8 &= (u16)~0x1;
                 D_800F9B08[0x21].unk8 &= (u16)~0x1;
                 D_800F9B08[0x22].unk8 &= (u16)~0x1;
@@ -718,7 +718,7 @@ void func_80054070(s16 idx){
 }
 void func_800543A4(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
-    Actor* actor2 =  GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor2 =  GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
     s16 id;
 
     switch(GET_ACTOR_PTR(idx)->status){

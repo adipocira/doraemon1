@@ -287,7 +287,7 @@ void func_80076768(){
     s16 id;
     s32 health;
 
-    id = D_80159178->unk48[cdata.unk41].unk0;
+    id = D_80159178[cdata.unk41].unk48[0].unk0;
     actor = GET_ACTOR_PTR(id);
 
     pos.x = actor->pos.x;
@@ -366,7 +366,7 @@ void func_80076768(){
     actor->actorVars.varC8.shorts[0] = varC8;
     actor->unk52 = 0;
     actor->unk50 = actor->unk52;
-    ((D_801591C0_struct_unk8*)D_80159178->unk8)[actor->actorVars.varC4.shorts[1]].unk0 = 0.0f;
+    D_80159178[actor->actorVars.varC4.shorts[1]].unk8 = 0.0f;
 }
 
 //todo
@@ -502,7 +502,7 @@ u16 func_80077050(){
 }
 
 void func_800770FC(){
-    Actor* actor = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
 
     actor->actorVars.varB8.shorts[0] = 0xF;
     
@@ -611,7 +611,7 @@ void func_800774FC(Actor* actor0, Actor* actor1){
 }
 
 s32 func_80077548(){
-    Actor* actor = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
+    Actor* actor = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
 
     if(actor->actorVars.varB8.shorts[0] == 0xB || actor->actorVars.varB8.shorts[0] == 0xF || actor->actorVars.varC4.shorts[0] == 0){
         return 0;

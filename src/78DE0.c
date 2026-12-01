@@ -141,7 +141,7 @@ void func_8007835C(Actor* actor){
 void func_800784C8(Actor* actor){
     D_801591C0_struct_unk4* temp_v0;
     
-    temp_v0 = &D_80159178->unk48[actor->actorVars.varC4.shorts[1]].unk4;
+    temp_v0 = &D_80159178[actor->actorVars.varC4.shorts[1]].unk48[0].unk4;
     
     if (temp_v0->unk14 == 1) {
         actor->actorVars.varAC.fp = (f32)temp_v0->valueX * 0.002;
@@ -182,7 +182,7 @@ void func_800785CC(Actor* actor){
     Actor* actor1;
     
     if(actor->actorVars.varB8.shorts[0] != 0xB && actor->actorVars.varB8.shorts[0] != 0xC && actor->actorVars.varB8.shorts[0] != 0xD && actor->actorVars.varB8.shorts[0] != 0xF){
-        sp74 = &((D_801591C0_struct_unk48*)D_80159178)[(s16)actor->actorVars.varC4.integer]; //fake
+        sp74 = &D_80159178[(s16)actor->actorVars.varC4.integer]; //fake
         
         actor->actorVars.varDC.fp = func_8000ADE0(actor->actorVars.varDC.fp + actor->actorVars.varAC.fp);
         actor->actorVars.varE4.fp += actor->actorVars.varB0.fp;
@@ -280,7 +280,7 @@ void func_800785CC(Actor* actor){
                 id2 = func_80023498(8, 0x1C2, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f);
                 func_80022F20(id2, func_800790FC);
                 GET_ACTOR_PTR(id2)->actorVars.varA0.integer = id;
-                GET_ACTOR_PTR(id2)->actorVars.varA4.integer = D_80159178->unk48[cdata.unk41].unk0;
+                GET_ACTOR_PTR(id2)->actorVars.varA4.integer = D_80159178[cdata.unk41].unk48[0].unk0;
                 GET_ACTOR_PTR(id2)->actorVars.varA8.fp = 2.5f;
 
                 D_800F0588.unk1D = 0;
@@ -431,7 +431,7 @@ void func_800790FC(s16 idx){
 void func_80079180(s16 idx){
     Actor* actor = GET_ACTOR_PTR(idx);
     
-    func_80073B80(controllers[(s16)actor->actorVars.varC4.integer], &D_80159178->unk48[(s16)actor->actorVars.varC4.integer].unk4);
+    func_80073B80(controllers[(s16)actor->actorVars.varC4.integer], D_80159178[(s16)actor->actorVars.varC4.integer].unk48[0].unk4);
     func_80077164(actor, idx);
 
     switch(actor->actorVars.varB8.shorts[0]){

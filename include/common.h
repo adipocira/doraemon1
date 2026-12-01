@@ -21,23 +21,16 @@ typedef struct D_801591C0_struct_unk4 {
 
 typedef struct D_801591C0_struct_unk48 {
     s16 unk0;
-    u8 unk2[2];
-    D_801591C0_struct_unk4 unk4[4];
-    u8 unk64[0x4];
+    D_801591C0_struct_unk4 unk4[1];
+    u8 unk1C[0x4];
 } D_801591C0_struct_unk48;
-
-typedef struct D_801591C0_struct_unk8{
-    f32 unk0;
-    u8 unk4[0x64];
-}D_801591C0_struct_unk8;
 
 typedef struct D_80159178_struct {
     u8 unk0;
     u8 unk1;
     u16 unk2;
     u16 unk4;
-    u8 unk6[0x2];
-    D_801591C0_struct_unk8 *unk8[1];
+    f32 unk8;
     f32 unkC;
     f32 unk10;
     f32 unk14;

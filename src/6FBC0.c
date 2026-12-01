@@ -26,8 +26,8 @@ void func_8006EFC0(s16 idx){
 	static u8 D_80159140;
 	
 	Actor* actor = GET_ACTOR_PTR(idx);
-	Actor* actor2 = GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0);
-	s16 idx2 = D_80159178->unk48[cdata.unk41].unk0;
+	Actor* actor2 = GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0);
+	s16 idx2 = D_80159178[cdata.unk41].unk48[0].unk0;
 	s32 i;
 
 	(void)"cdata.item(x) = %llx\n";
@@ -211,12 +211,12 @@ void func_8006EFC0(s16 idx){
 			
 			D_800E69C0.syscalls |= 0x1;
 			
-			GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->flags &= ~0x4000;
+			GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->flags &= ~0x4000;
 			
 			GET_ACTOR_PTR(idx)->status = 52;
 			break;
 		case 52:
-			if(func_80024E0C(idx, D_80159178->unk48[cdata.unk41].unk0) > 150.0f){
+			if(func_80024E0C(idx, D_80159178[cdata.unk41].unk48[0].unk0) > 150.0f){
 				GET_ACTOR_PTR(idx)->status = 0;
 			}
 			break;

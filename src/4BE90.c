@@ -48,7 +48,7 @@ void func_8004B290(s16 idx){
     (void)" sound\n";
     (void)")";
 
-    id2 = D_80159178->unk48[cdata.unk41].unk0;
+    id2 = D_80159178[cdata.unk41].unk48[0].unk0;
     sp4C = D_801414A4[actor->unk38];
     dist = func_80024E0C(idx, actor->actorVars.varBC.integer);
     D_80154618 = func_800253B0(id2, idx);
@@ -210,7 +210,7 @@ void func_8004B290(s16 idx){
                 D_800E6B20.unk25 = 4;\
                 D_800E6B20.unk29 = 5;
 
-                GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->flags &= ~0x4000;
+                GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->flags &= ~0x4000;
                 GET_ACTOR_PTR(idx)->status = 10;
             }
 
@@ -681,7 +681,7 @@ void func_8004B290(s16 idx){
             
             D_800F0588.unk30 = 0;
             
-            GET_ACTOR_PTR(D_80159178->unk48[cdata.unk41].unk0)->flags &= ~0x4000;
+            GET_ACTOR_PTR(D_80159178[cdata.unk41].unk48[0].unk0)->flags &= ~0x4000;
             D_800E69C0.syscalls |= 1;
             
             return;

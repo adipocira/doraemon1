@@ -322,7 +322,7 @@ s32 func_80075AF8(Actor* actor){
 }
 
 void func_80075BD8(Actor* actor, s16 idx){
-	D_801591C0_struct_unk4* temp = D_80159178->unk48[actor->actorVars.varC4.shorts[1]].unk4;
+	D_801591C0_struct_unk4* temp = D_80159178[actor->actorVars.varC4.shorts[1]].unk48[0].unk4;
 
 	if(temp->unk14 != 0 && (actor->unk48 == 1 || actor->unk48 == 0)){
 		func_8007E570(actor, 0.35f);
@@ -349,7 +349,7 @@ void func_80075BD8(Actor* actor, s16 idx){
 
 
 void func_80075D0C(Actor* actor, s16 idx){
-	D_801591C0_struct_unk4* temp = D_80159178->unk48[actor->actorVars.varC4.shorts[1]].unk4;
+	D_801591C0_struct_unk4* temp = D_80159178[actor->actorVars.varC4.shorts[1]].unk48[0].unk4;
 
 	if(temp->unk14 != 0 && (actor->unk48 == 1 || actor->unk48 == 0)){
 		func_8007E570(actor, 0.35f);
@@ -369,7 +369,7 @@ void func_80075D0C(Actor* actor, s16 idx){
 }
 
 void func_80075E0C(Actor* actor, s16 idx){
-	D_801591C0_struct_unk4* temp = D_80159178->unk48[actor->actorVars.varC4.shorts[1]].unk4;
+	D_801591C0_struct_unk4* temp = D_80159178[actor->actorVars.varC4.shorts[1]].unk48[0].unk4;
 	f32 fv0;
 
 	if(temp->unk14 != 0 && (actor->unk48 == 1 || actor->unk48 == 0)){

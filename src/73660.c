@@ -52,9 +52,9 @@ void func_80072A60(s16 idx){
 		D_8015A392 &= ~DEBUG_FLAG(ZZ_DEBUG_FLAG_2);
 	}
 	
-	func_80073B80(controllers[(s16)actor->actorVars.varC4.integer], D_80159178->unk48[(s16)actor->actorVars.varC4.integer].unk4);
+	func_80073B80(controllers[(s16)actor->actorVars.varC4.integer], D_80159178[(s16)actor->actorVars.varC4.integer].unk48[0].unk4);
 
-	actor->unk6E = D_80159178->unk48[(s16)actor->actorVars.varC4.integer].unk4[0].maxValue * 2 +80;
+	actor->unk6E = D_80159178[(s16)actor->actorVars.varC4.integer].unk48[0].unk4[0].maxValue * 2 +80;
 
 	func_80073F28(idx);
 	func_8007E370(actor);
@@ -272,7 +272,7 @@ void func_80073094(Actor* actor){
 	}
 }
 void func_80073174(Actor* actor){
-	D_801591C0_struct_unk4* v0 = D_80159178->unk48[actor->actorVars.varC4.shorts[1]].unk4;
+	D_801591C0_struct_unk4* v0 = D_80159178[actor->actorVars.varC4.shorts[1]].unk48[0].unk4;
 	s16 t0 = actor->unk6A;
 	s16 a1 = actor->actorVars.varB8.shorts[0];
 	s16 id;
@@ -712,9 +712,7 @@ void func_80073F28(s16 idx){
 		}
 	}
 	else{
-		//todo fix unk8
-		ft1 = (((D_801591C0_struct_unk8 *)(D_80159178->unk8))[actor->actorVars.varC4.shorts[1]]).unk0;
-		
+		ft1 = D_80159178[actor->actorVars.varC4.shorts[1]].unk8;
 		fv0 = D_802BD4A8[actor->unk48].unk0;
 		
 		if(ft1 == 0xFF || ft1 == 0xFE){
@@ -892,9 +890,9 @@ void func_80074594(s16 idx){
 void func_8007461C(s16 idx){
 	Actor* actor = GET_ACTOR_PTR(idx);
 	
-	func_80073B80(controllers[actor->actorVars.varC4.shorts[1]], D_80159178->unk48[actor->actorVars.varC4.shorts[1]].unk4);
+	func_80073B80(controllers[actor->actorVars.varC4.shorts[1]], D_80159178[actor->actorVars.varC4.shorts[1]].unk48[0].unk4);
 	
-		actor->unk6E = D_80159178->unk48[(s16)actor->actorVars.varC4.integer].unk4[0].maxValue * 2 +80;
+		actor->unk6E = D_80159178[(s16)actor->actorVars.varC4.integer].unk48[0].unk4[0].maxValue * 2 +80;
 
 	func_80073F28(idx);
 	func_8007E370(actor);
