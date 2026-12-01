@@ -63,6 +63,8 @@ typedef struct cdata_struct {
 #define RAD2DEG(x) (x * (180.0 / M_PI))
 #define DEG2RAD(x) (x * (M_PI / 180.0))
 
+#define RAD2DEG_ALT2(x) ((x * 360) / (2.0 * 3.14))
+
 #define DEG2RAD_ALT(x) ((x * (2.0 * 3.14)) / 360.0)
 #define DEG2RAD_ALT2(x) ((x * 3.14) / 180.0)
 #define DEG2RAD_ALT3(x) (x * 0.0174)

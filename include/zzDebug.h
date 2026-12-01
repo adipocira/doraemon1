@@ -13,6 +13,8 @@ typedef enum DebugFlags{
 	ZZ_DEBUG_FLAG_SOUND = 4,
 	ZZ_DEBUG_FLAG_5 = 5,
 	ZZ_DEBUG_FLAG_6 = 6,
-}ZZDebugModes;
+}ZZDebugFlags;
+
+extern u16 D_8015A392;
 
 #endif

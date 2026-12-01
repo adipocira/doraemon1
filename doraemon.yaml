@@ -179,7 +179,7 @@ segments:
       - [0x789F0, c]
       - [0x78DE0, c]
       - [0x7A2A0, c]
-      - [0x7B6C0, asm]
+      - [0x7B6C0, c]
 
       - [0x7C780, asm]
       - [0x7F2B0, asm]
@@ -605,7 +605,7 @@ segments:
 
       - [0xC6BC0, .rodata, 7A2A0]
 
-      - [0xC6D00, rodata, 7B6C0]
+      - [0xC6D00, .rodata, 7B6C0]
 
       - [0xC6DF0, rodata]
 

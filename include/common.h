@@ -231,7 +231,13 @@ extern D_801525E0_struct D_801525E0[];
 typedef struct D_800F9B08_struct{
     u8 unk0[0x8];
     u16 unk8;
-    u8 unkA[0x32];
+    u8 unkA[0x1A];
+	f32 unk24;
+	f32 unk28;
+	f32 unk2C;
+	f32 unk30;
+	f32 unk34;
+	u8 unk38[0x4];
 }D_800F9B08_struct;
 extern D_800F9B08_struct D_800F9B08[];
 

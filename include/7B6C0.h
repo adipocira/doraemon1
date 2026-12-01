@@ -10,9 +10,9 @@ void func_8007AB6C(s16 idx);
 void func_8007AC28(struct Actor* actor);
 void func_8007AF30(struct Actor* actor);
 void func_8007B0D4(struct Actor* actor);
-void func_8007B1CC(struct Actor* actor);
+void func_8007B1CC(struct Actor *actor);
 void func_8007B228(struct Actor* actor);
 void func_8007B324(struct Actor* actor);
-void func_8007E570(struct Actor* actor, f32);
+void func_8007B4C4(struct Actor* actor);
 
 #endif
