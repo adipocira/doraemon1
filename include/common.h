@@ -41,6 +41,7 @@ typedef struct D_80159178_struct {
     D_801591C0_struct_unk48 unk48[1];
 } D_80159178_struct;
 
+extern D_80159178_struct D_800F9910;
 extern D_80159178_struct D_80159178[1];
 
 typedef struct D_801414A0_ptr_struct {
@@ -100,23 +101,6 @@ typedef struct D_801414A0_struct{
 
 extern D_801414A0_ptr_struct* D_801414A0[];
 
-typedef struct D_800F9910_struct {
-    u8 unk0;
-    u8 unk1;
-    u16 unk2;
-    u16 unk4;
-    f32 unk8;
-    f32 unkC;
-    f32 unk10;
-    f32 unk14;
-    f32 unk18;
-    f32 unk1C;
-    f32 unk20;
-    
-    /* todo more*/
-}D_800F9910_struct;
-
-extern D_800F9910_struct D_800F9910;
 
 typedef struct D_80141CB0_struct{
     s16 unk0;
@@ -229,15 +213,21 @@ typedef struct D_801525E0_struct {
 extern D_801525E0_struct D_801525E0[];
 
 typedef struct D_800F9B08_struct{
-    u8 unk0[0x8];
+    s32 unk0;
+	s32 unk4;
     u16 unk8;
-    u8 unkA[0x1A];
+    f32 unkC;
+	f32 unk10;
+	f32 unk14;
+	f32 unk18;
+	f32 unk1C;
+	f32 unk20;
 	f32 unk24;
 	f32 unk28;
 	f32 unk2C;
 	f32 unk30;
 	f32 unk34;
-	u8 unk38[0x4];
+	f32 unk38;
 }D_800F9B08_struct;
 extern D_800F9B08_struct D_800F9B08[];
 
@@ -360,9 +350,10 @@ typedef struct D_80142BB8_struct{
     f32 unk2C;
     f32 unk30;
     s16 unk34;
-    u8 unk36[0x1002];
-    Light unk1038;
-    u8 pad1048[0x604];
+    Light unk38;
+	u8 unk40[0xFF0];
+    Light unk1038[7];
+    u8 unk10A8[0x5A4];
     f32 unk164C;
     f32 unk1650;
     f32 unk1654;
@@ -440,14 +431,33 @@ typedef struct D_8014ABB8_struct{
 
 extern D_8014ABB8_struct D_8014ABB8;
 
+typedef struct D_801B58AC_struct_unk14_unk4{
+	u8 unk0[0x40];
+	s16 unk40;
+	s16 unk42;
+	s16 unk44;
+	u8 unk48[0x8];
+	s16 unk50;
+	s16 unk52;
+	s16 unk54;
+}D_801B58AC_struct_unk14_unk4;
+
+typedef struct D_801B58AC_struct_unk14{
+	u8 unk0[0x4];
+	D_801B58AC_struct_unk14_unk4* unk4;
+}D_801B58AC_struct_unk14;
+
 typedef struct D_801B58AC_struct{
-    u8 unk0[0x4CC];
-    f32 unk4CC;
-    u8 unk4D0[0x14];
-    u16 unk4E4;
+    Vec3f unk0;
+	u8 unkC[0x4];
+	s32 unk10;
+	D_801B58AC_struct_unk14* unk14;
+	s32 unk18;
+	u16 unk1C;
+	u8 unk1E[0x6];
 }D_801B58AC_struct;
 
-extern D_801B58AC_struct* D_801B58AC;
+extern D_801B58AC_struct* D_801B58AC[];
 
 typedef struct D_80336980_struct{
     s16 unk0;
@@ -583,4 +593,25 @@ typedef struct D_802BDE5C_struct{
 }D_802BDE5C_struct;
 
 extern D_802BDE5C_struct D_802BDE5C[];
+
+typedef struct D_800F63F0_unk80_struct{
+	Vec3f unk0;
+	Gfx* dl1;
+	Gfx* dl2;
+}D_800F63F0_unk80_struct;
+
+typedef struct D_800F63F0_struct{
+	Mtx m[2];
+	D_800F63F0_unk80_struct* unk80;
+}D_800F63F0_struct;
+
+extern D_800F63F0_struct D_800F63F0[];
+
+typedef struct D_800F9B10_struct{
+	u16 unk0;
+	u8 unk2[0x3A];
+}D_800F9B10_struct;
+
+extern D_800F9B10_struct D_800F9B10[];
+
 #endif

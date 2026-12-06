@@ -995,8 +995,8 @@ void func_8003BFAC(s16 idx){
             }
             break;
         case 13:
-            (&D_801B58AC)[cdata.nextstg]->unk4E4 |= 2; 
-            (&D_801B58AC)[cdata.nextstg]->unk4CC = 300.0f; 
+            D_801B58AC[cdata.nextstg][0x22].unk1C |= 2; 
+            D_801B58AC[cdata.nextstg][0x22].unk0.y = 300.0f; 
             GET_ACTOR_PTR(idx)->status = 10;
             return;
         case 14:

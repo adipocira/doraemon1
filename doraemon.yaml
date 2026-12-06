@@ -90,6 +90,8 @@ segments:
       - [0xA160, c, csplayer]
 
       - [0xB4E0, asm]
+
+      #gfx
       - [0xC830, asm]
       - [0xC9E0, asm]
 
@@ -115,8 +117,8 @@ segments:
       - [0x147B0, c]
       - [0x14B00, c]
       - [0x15040, c]
+      - [0x15F60, c]
 
-      - [0x15F60, asm]
       - [0x1D870, asm]
 
       - [0x23B20, c]
@@ -503,7 +505,7 @@ segments:
 
       - [0xC2190, rodata] 
 
-      - [0xC2270, rodata]
+      - [0xC2270, .rodata, 15F60]
 
       - [0xC24C0, rodata]
       
